@@ -1,0 +1,24 @@
+{
+  "name": "realtime-chat-application",
+  "version": "1.0.0",
+  "description": "Production-Style Real-Time Chat Application Using WebSockets, Node.js, Express, React, Vite, Tailwind CSS and MongoDB",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "test": "cd backend && npm test",
+    "build:frontend": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "websocket",
+    "socket.io",
+    "mern",
+    "real-time",
+    "chat",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "Senior Full-Stack Engineer",
+  "license": "MIT"
+}
+
